@@ -30,7 +30,12 @@ header {
     align-items: center;
 }
 
-header img {
+header a {
+    height: 100%;
+    align-content: center;
+}
+
+header a img {
     height: 80%;
 }
 
